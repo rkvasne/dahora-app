@@ -1,10 +1,10 @@
 # 📚 Índice de Documentação - Dahora App
 
-> **Ponto central de navegação** para toda documentação do projeto Dahora App v0.2.16
+> **Ponto central de navegação** para toda documentação do projeto Dahora App v0.3.0
 
 > Navegação: [README do projeto](../README.md) • [CHANGELOG](../CHANGELOG.md)
 
-> **Última atualização:** 20 de janeiro de 2026
+> **Última atualização:** 07 de setembro de 2026
 
 ---
 
@@ -49,6 +49,7 @@
 - **[architecture.md](architecture.md)** - Estrutura, componentes e padrões
 - **[implementation-details.md](implementation-details.md)** - Workarounds e detalhes de implementação
 - **[clipboard-monitor.md](clipboard-monitor.md)** - Pesquisa sobre otimização de clipboard com Windows API Events
+- **[dahora-rust/README.md](../dahora-rust/README.md)** - 🦀 Nova arquitetura nativa em Rust (Tauri v2 + React)
 
 ### Qualidade e Auditorias
 - **[technical-audit-2026-01.md](technical-audit-2026-01.md)** - Auditoria técnica, alinhamento de docs e auditoria de logs (Jan/2026)

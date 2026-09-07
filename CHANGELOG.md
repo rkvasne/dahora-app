@@ -7,6 +7,15 @@ e este projeto adere ao [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-09-07
+
+### 🚀 Nova Edição Rust (Tauri v2)
+- **Scaffold e Engine Nativa (`dahora-rust`):** Reengenharia completa do app para Rust + Tauri v2 + React/TypeScript no diretório `dahora-rust/`.
+- **Performance & Recursos:** Binário de produção compacto (5.1 MB), uso de memória reduzido para ~20–28 MB e monitor de clipboard Win32 orientado a eventos (`AddClipboardFormatListener`, 0.0% CPU em repouso).
+- **Retrocompatibilidade DPAPI:** Criptografia compatível com o schema do app Python, carregando configurações e histórico pré-existentes de `%APPDATA%\DahoraApp`.
+- **Colagem Automática Otimizada:** Simulação via Win32 `SendInput` com desativação preventiva de teclas modificadoras físicas (`Shift`).
+- **Interface Glassmorphism:** UI moderna com abas (Geral, Atalhos, Histórico e Sobre), preview em tempo real e gerenciador de atalhos personalizados.
+
 ### ♻️ Refatoração & Estrutura
 - **Reorganização de Pastas:** Projeto reestruturado para seguir o padrão `PROJECT_STRUCTURE_STANDARD.md` (Padrão Python)
   - `build.py`, `debug_hotkey.py`, `install.bat` movidos para `scripts/`

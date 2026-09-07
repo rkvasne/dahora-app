@@ -776,13 +776,28 @@ Validado e aplicado
 - [Python Type Hints](https://docs.python.org/3/library/typing.html)
 - [Git Flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
+## 15. Edição Rust (Tauri v2) - Nova Arquitetura Nativa
+
+Em setembro de 2026, foi implementada a reengenharia nativa do app localizada no diretório `dahora-rust/`:
+
+- **Runtime & Framework:** Rust 1.80+ com Tauri v2.
+- **Frontend:** React 19 + TypeScript + CSS moderno com Glassmorphism.
+- **Monitor de Clipboard:** Win32 `AddClipboardFormatListener` em janela oculta `HWND_MESSAGE`, eliminando o polling de CPU e operando a 0% em idle.
+- **Inserção de Timestamp:** Win32 `SendInput` com desativação temporária da tecla `Shift` para evitar colisões físicas de atalho.
+- **Persistência & Criptografia:** Compatibilidade total com DPAPI (`CryptProtectData`/`CryptUnprotectData`) usando a mesma entropia `b"DahoraApp-clipboard-history-v1"`, lendo e gravando em `%APPDATA%\DahoraApp`.
+- **System Tray:** Gerenciado via `tauri::tray::TrayIconBuilder` com itens dinâmicos e controle de janelas com `window.hide()`.
+
 ---
 
-**Última Atualização:** 13 de janeiro de 2026
-**Versão da Documentação:** 1.2
-**Status:** Completa e em produção
+**Última Atualização:** 07 de setembro de 2026
+**Versão da Documentação:** 1.3
+**Status:** Completa (Python em produção; Rust em validação técnica)
 
 ### Changelog da Documentação
+
+**v1.3 (07/09/2026):**
+- Adicionada seção 15: Edição Rust (Tauri v2) - Nova Arquitetura Nativa
+- Documentados componentes nativos Win32 (SendInput, AddClipboardFormatListener, DPAPI) e estrutura em `dahora-rust/`
 
 **v1.2 (13/01/2026):**
 - Adicionados diagramas visuais em Mermaid:

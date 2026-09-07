@@ -517,7 +517,7 @@ Se o projeto mantiver changelog, use um padrão consistente (ex.: Keep a Changel
 
 ---
 
-**Última atualização:** 27 de janeiro de 2026  
-**Versão do App:** 0.2.16  
-**Status:** ✅ Projeto configurado com Prompt Files via `E:\Agents`  
-**Testes:** suíte automatizada (pytest) | **Hacks tratados:** 14 de 14 (100%)
+**Última atualização:** 07 de setembro de 2026  
+**Versão do App:** 0.3.0  
+**Status:** ✅ Projeto com nova engine Rust (Tauri v2) e suíte automatizada  
+**Testes:** suíte automatizada (pytest + cargo test) | **Hacks tratados:** 14 de 14 (100%)

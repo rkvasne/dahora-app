@@ -65,3 +65,27 @@ htmlcov/
 
 # Symlink para Agents rules (solução local de desenvolvimento)
 .agents-rules
+.agent/hub
+.agent/hub/
+
+# >>> hub:telemetry-retention (gerenciado pelo Hub — nao editar a mao)
+# O historico do ecossistema mora NO SATELITE. Auditado em 27/08/2026: os
+# satelites que ja versionavam telemetria preservaram eventos desde fevereiro;
+# os que a mantinham so local perderam tudo que passou do buffer de 200.
+#
+# Volatil (ignorado): usage.json e a janela de 200 do dashboard, reescrita a
+# cada evento; logs e backups sao ruido de diff.
+telemetry/usage.json
+telemetry/prompt-lifecycle.json
+telemetry/prompt-usage-sync.json
+telemetry/events-archive.jsonl
+telemetry/backups/
+telemetry/hub-sync.json
+telemetry/*.log
+#
+# Duravel (VERSIONADO): snapshots particionados por mes. A particao fecha
+# quando o mes acaba e o Git para de reescreve-la. Varrido em 27/08/2026:
+# zero credencial, e-mail, IP, JWT ou caminho de usuario.
+!telemetry/snapshots/
+!telemetry/snapshots/**
+# <<< hub:telemetry-retention
