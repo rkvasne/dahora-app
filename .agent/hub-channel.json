@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
   "channel": "auto",
-  "expectedSha": "ae8f5524ae04938339f4f077149b4ebfe40d5d32",
-  "notes": "Use canary somente para testar o Hub vivo; nao ha checkout automatico."
+  "expectedSha": "d7e270359152ffdd4c14df8b473b3cfebdd1ebc7",
+  "notes": "Use canary somente para testar o Hub vivo; nao ha checkout automatico.",
+  "lastAutoRepin": {
+    "from": "ae8f5524ae04938339f4f077149b4ebfe40d5d32",
+    "to": "d7e270359152ffdd4c14df8b473b3cfebdd1ebc7",
+    "at": "2026-09-08T04:08:16.119Z",
+    "impact": "low",
+    "checks": ["clean_tree", "ancestor_compatible", "impact_below_threshold"]
+  }
 }

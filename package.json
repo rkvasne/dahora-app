@@ -1,0 +1,51 @@
+{
+  "name": "dahora-app",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:python": "py main.py",
+    "dev:rust": "npm --prefix dahora-rust run dev",
+    "build:python": "py scripts/build.py",
+    "build:rust": "npm --prefix dahora-rust run build",
+    "test:python": "py -m pytest",
+    "test:rust": "cmd /c cargo test --manifest-path dahora-rust/src-tauri/Cargo.toml",
+    "test": "npm run test:python",
+    "lint:python": "py -m flake8 dahora_app/",
+    "typecheck:python": "py -m mypy dahora_app/",
+    "format:python": "py -m black dahora_app/",
+    "analyze:circular": "node .agent/hub/system/scripts/run-madge-circular.js --target .",
+    "verify:changed": "node .agent/hub/system/validators/validator-integrity.js --changed --profile gate",
+    "verify:fix:changed": "node .agent/hub/system/validators/validator-integrity.js --changed --fix --profile gate",
+    "verify:staged": "node .agent/hub/system/validators/validator-integrity.js --staged --profile gate",
+    "verify:full": "node .agent/hub/system/validators/validator-integrity.js --profile full",
+    "verify:fix:full": "node .agent/hub/system/validators/validator-integrity.js --fix --profile full",
+    "audit:quality": "node .agent/hub/system/validators/validator-integrity.js --profile audit",
+    "verify": "node .agent/hub/system/scripts/verify-auto.js",
+    "verify:fix": "node .agent/hub/system/scripts/verify-auto.js --fix",
+    "verify:auto": "node .agent/hub/system/scripts/verify-auto.js",
+    "verify:governance": "node .agent/hub/system/scripts/verify-auto.js --profile governance",
+    "format": "node .agent/hub/system/scripts/format-worktree.js",
+    "format:check": "node .agent/hub/system/scripts/format-worktree.js --check",
+    "format:staged": "node .agent/hub/system/scripts/format-worktree.js --staged",
+    "format:all": "node .agent/hub/system/scripts/format-worktree.js --all",
+    "format:check:all": "node .agent/hub/system/scripts/format-worktree.js --all --check",
+    "doctor:satellite": "node .agent/hub/system/scripts/doctor-satellite.js",
+    "check:hub": "node .agent/hub/system/scripts/check-hub-version.js",
+    "prompt:next": "node .agent/hub/system/scripts/prompt-next.js",
+    "build:workbench": "node .agent/hub/system/generators/build-workbench.js",
+    "workbench:serve": "node .agent/hub/system/scripts/workbench-server.js",
+    "check:runtime": "node .agent/hub/system/validators/validator-node-runtime.js --satellite-local --project .",
+    "state": "node .agent/hub/system/scripts/hub-state.js --project .",
+    "telemetry:snapshot": "node .agent/hub/system/scripts/telemetry-snapshot.js",
+    "qa:governance": "npm run analyze:circular"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "prettier": "3.9.6"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -37,6 +37,8 @@ __pycache__/
 .Python
 env/
 venv/
+node_modules/
+target/
 
 # Release helper trash (arquivos movidos da raiz)
 .release_trash/

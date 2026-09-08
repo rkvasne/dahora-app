@@ -6,7 +6,7 @@ import os
 
 # Informações do aplicativo
 APP_NAME = "DahoraApp"
-APP_VERSION = "0.3.0"
+APP_VERSION = "0.3.1"
 APP_TITLE = "Dahora App - Sistema de Timestamp"
 
 

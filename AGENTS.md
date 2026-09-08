@@ -1,9 +1,90 @@
-# AGENTS.md
+# 🤖 AI Agents - dahora-app
 
-> Este arquivo fornece instruções para agentes de IA que trabalham neste projeto.
-> Compatível com: VS Code + Copilot, Cursor, Windsurf, Trae, Gemini CLI, e outros.
->
-> Propósito: README.md é para humanos. AGENTS.md é para agentes de IA — contém contexto técnico detalhado que seria verboso demais num README: comandos de build, testes, convenções de código, estrutura do projeto.
+> **Link do Hub:** `.agent/hub/` (Obrigatório)
+> **Hub Version:** v0.12.1
+> **Modo:** Hub-First & SSoT (Single Source of Truth)
+
+Este projeto integra o ecossistema Agents Hub. O Agente de IA deve priorizar as definições centralizadas no Hub para comportamento e governança.
+
+> **Convenção de exemplos:** quando este arquivo ou a documentação local mostrar comandos/caminhos de um shell específico, trate isso como **exemplo operacional**, não como contrato exclusivo. A regra geral do ecossistema continua **neutra e cross-platform**.
+
+---
+
+## 🖥️ Identidade & Ambiente Local
+
+- **Objetivo:** Utilitário desktop para produtividade (timestamps, atalhos globais, clipboard e system tray)
+- **Stack:** Python 3.12+ (CustomTkinter/winotify) + Rust (Tauri v2 / React 19)
+- **OS Context:** Windows 11 (Windows-first, cross-platform)
+- **Documentação Local:** `README.md`, `CHANGELOG.md` e `docs/`
+
+---
+
+## 🧠 Governança Local (Injeção de Contexto)
+
+Para garantir a qualidade e o nível sênior de execução, siga as regras do Hub Central em tempo real:
+
+1. **⚓ Âncora de Identidade (Anti-Alucinação):**
+   - **MANTATÓRIO:** Antes de agir, valide sua **jurisdição**. Sua atuação é limitada estritamente ao repositório do projeto local.
+   - Consulte: Mapeamento de Corpus (`user_information`), `.agent/memory/project-status.md` e o `GEMINI.md` local.
+   - 📖 Siga o protocolo em: `.agent/hub/brain/constitution/rule-universal-principles.md` (Seção ⚓).
+
+2. **🚫 Jurisdição de Atuação (Anti-Transgressão):**
+   - **MANDATÓRIO:** Você deve agir EXCLUSIVAMENTE dentro da raiz deste projeto. É terminantemente PROIBIDO realizar diagnósticos, auditorias ou edições em outros diretórios visíveis no workspace. Sua única interface externa autorizada é o link `.agent/hub/`.
+   - Se o usuário solicitar ações em outros projetos enquanto você estiver instanciado aqui, pare imediatamente e declare **Incompetência de Escopo por Limite de Jurisdição**.
+
+3. **🧭 Diagnóstico Sistêmico (Causa Raiz Real):**
+   - Se o gargalo principal não estiver no código, você PODE dizer isso claramente e classificar o achado como `problema no projeto`, `problema no ambiente de desenvolvimento` ou `problema no setup do notebook/host`.
+   - Isso inclui casos em shell, IDE, PATH, VS Code, Codex, Git, Node, Windows ou tooling do host.
+   - **Limite mantido:** você NÃO pode sair executando mudanças fora da raiz por conta própria. Fora da raiz, só com autorização explícita do usuário e, quando fizer sentido, com o fluxo do Prompt 31 de jurisdição temporária.
+
+4. **Princípios Universais (Comportamento/Comunicação):**
+   - 📖 Leia: `.agent/hub/brain/constitution/rule-universal-principles.md`
+   - Aplique: Honestidade, Anti-concordância, Regra de Commits (pt-BR) e protocolos de segurança.
+   - Responda em português com o resultado e o impacto primeiro; use linguagem simples, frases curtas e termos técnicos somente quando ajudarem.
+   - Em conclusões simples ou moderadas, mire cerca de 80–180 palavras e não repita a mesma informação em seções diferentes.
+   - Feche respostas técnicas significativas com `Fonte | Ausência | Suposição`. Inclua `Sugestões opcionais` somente para ações adicionais que não repitam o próximo passo ou a rota.
+
+5. **🛡️ Proteção de Dados Destrutivos (Anti-Bypass):**
+   - Sem autorização explícita do usuário, não execute `seed`, `reset`, `clear`, `cleanup`, `wipe`, `purge`, `rescue` nem qualquer script/comando que altere ou apague dados em massa.
+   - Se o projeto já tiver trava de segurança, é proibido criar script alternativo, alias novo ou outro caminho para contorná-la.
+   - Também é proibido editar, remover ou enfraquecer essa trava sem autorização explícita.
+   - Ao encontrar um bloqueio, pare, explique a trava e peça autorização.
+
+6. **🛑 Trava Crítica de Comandos Destrutivos:**
+   - Sem autorização explícita do usuário, é PROIBIDO executar `git checkout -- <caminho>`, `git restore <caminho>`, `git reset --hard`, `git clean -fd`/`-fx` ou `git stash`/`drop`/`clear` sobre worktree com alterações não commitadas — esses comandos apagam trabalho NÃO commitado e são irreversíveis.
+   - Também entram na trava: filesystem destrutivo (`rm -rf`, `rimraf`, `del /s /q`, `Remove-Item -Recurse -Force`) e dados em massa (`seed`, `reset`, `clear`, `cleanup`, `wipe`, `purge`, `rescue`), incluindo equivalentes por GUI, script ou alias.
+   - Protocolo obrigatório: **PARE → LISTE** o que será perdido → **PERGUNTE** citando o comando exato → **SÓ EXECUTE** após confirmação explícita do usuário neste turno.
+   - 📏 Lista canônica curta (SSoT): `.agent/hub/brain/constitution/rule-critical-safety.md`. Em divergência de lista, a canônica vence.
+
+7. **Personas & Brainstorming:**
+   - 🎭 Índice: `.agent/hub/brain/personas/INDEX.md` — descubra o modo pelos triggers e invoque diretamente.
+   - ▶️ Invocar: `@.agent/hub/brain/personas/mode-[nome].md` (não carregue a pasta inteira).
+   - Siga: Protocolo Socrático antes de qualquer implementação complexa, com uma única rodada de até 3 perguntas em lote.
+   - Na mesma resposta das perguntas, inclua sempre uma seção fixa `Respostas recomendadas`.
+   - Essa seção deve trazer uma resposta consolidada, curta e pronta para uso, com `Suposição` explícita quando houver incerteza.
+   - Se o usuário responder `ok`, `segue`, `pode usar as recomendadas`, `aprovado` ou equivalente, implemente na rodada seguinte sem abrir nova bateria de perguntas.
+
+8. **Capacidades (Skills):**
+   - 🛠️ Índice: `.agent/hub/capabilities/SKILLS-INDEX.md` — **antes de implementar lógica nova de um domínio conhecido** (banco, deploy, testes, segurança, `.env`, SEO, i18n, etc.), confira primeiro se existe uma skill aplicável. Não assuma que não existe — o índice é rápido de escanear e evita reinventar um padrão que o Hub já resolveu.
+   - ▶️ Invocar: `@.agent/hub/capabilities/[categoria]/[nome]/SKILL.md` (não carregue a pasta inteira).
+   - 🔗 Prompt oficial: consulte `executionProfiles.<id>` em `.agent/hub/brain/prompts/prompt-registry.json` e carregue completamente somente as skills vinculadas antes de executar a rodada.
+   - 🔐 **`.env.local`/`.env.example`:** ao criar um projeto novo ou organizar/migrar variáveis de ambiente, carregue `@.agent/hub/capabilities/ops/env-setup/SKILL.md` ANTES de escrever qualquer coisa — define o padrão de 8 seções do Hub (template + guia + `env:audit`/`env:reorganize`) e evita reinventar a estrutura a cada satélite.
+   - 📚 **Documentação externa:** quando a tarefa depender de API, biblioteca, framework, SDK, runtime, ferramenta ou padrão sujeito a mudança, consulte a fonte oficial atualizada; use `Context7` se estiver disponível e, caso contrário, não bloqueie o fluxo — registre a fonte e a versão utilizadas. `Context7` é documentação versionada, diferente do MCP `context-mode`, que otimiza o uso de contexto.
+
+9. **Operação do Hub no Satélite:**
+   - 📘 Leia: `.agent/hub/docs/guides/guide-satellite-hub-operations.md`
+   - Use esse guia como leitura base para entender quando aplicar `verify`, `verify:full`, `audit:quality`, `doctor:satellite`, `governance:bootstrap` e os prompts `18`, `19`, `23`, `29` e `33`.
+   - Trate `verify` e `verify:full` como governança/integridade; o comando `test` deve continuar reservado à suíte real do produto.
+   - Para mudanças funcionais, prefira testes unitários e de integração; E2E/Playwright só entram quando houver justificativa real.
+   - Nos scripts principais do Hub, use a linha `Hub vX.X.X` no começo ou no fim da saída para confirmar rapidamente qual pacote de governança o satélite está executando.
+   - Para CLIs com descoberta própria de contexto (ex: OMP, em que `.github/copilot-instructions.md` ofusca o `AGENTS.md`), rode `node .agent/hub/system/generators/build-ide.js --target omp` para gerar `.omp/AGENTS.md` + `.omp/RULES.md` (bridge de prioridade máxima + trava crítica sticky). 📖 Detalhes: `.agent/hub/docs/guides/guide-build-ide.md`.
+
+10. **♻️ Reuso Primeiro (Hooks & Helpers):**
+    - Antes de escrever lógica nova, procure hook, helper ou utilitário equivalente já existente no projeto (`hooks/`, `utils/`, `helpers/`, `lib/`, `services/` ou pastas equivalentes).
+    - Se a mesma lógica aparecer em 2 ou mais lugares (fetch, validação, formatação, efeitos, acesso a dados), **sempre sugira** a extração para um custom hook (React) ou helper/serviço nomeado — mesmo que a extração fique para uma rodada futura.
+    - A extração só é aplicada com aprovação explícita do usuário (Regra Máxima de Alteração); sem aprovação, registre a sugestão no checklist final.
+    - Não abstraia prematuramente: uma ocorrência única não vira helper "por precaução" (YAGNI).
+    - 📖 Detalhes: `.agent/hub/brain/constitution/rule-universal-principles.md` (Seção "REUSO PRIMEIRO").
 
 ---
 
@@ -170,10 +251,10 @@ No chat do Copilot, digite **`/`** seguido do nome do modo:
 | Contexto | Comando | Descrição |
 |----------|---------|-----------|
 | 🏗️ **Arquitetura** | `/modo-arquiteto` | Design, planejamento, roadmap |
-| � **Backend** | `/modo-backend` | APIs, banco de dados, lógica |
-| � **Debugging** | `/modo-depurador` | Debug unificado |
-| � **DevOps** | `/modo-devops` | Infra, CI/CD, administração |
-| � **Documentação** | `/modo-documentacao` | Docs, README, guias |
+| ⚙️ **Backend** | `/modo-backend` | APIs, banco de dados, lógica |
+| 🐛 **Debugging** | `/modo-depurador` | Debug unificado |
+| 🚀 **DevOps** | `/modo-devops` | Infra, CI/CD, administração |
+| 📝 **Documentação** | `/modo-documentacao` | Docs, README, guias |
 | 🎨 **Frontend/UI** | `/modo-frontend` | React, CSS, componentes |
 | 🧐 **Code Review** | `/modo-code-review` | Revisões de PR e boas práticas |
 | 🔀 **Git/VCS** | `/modo-git` | Commits, branches, merges |
@@ -517,7 +598,17 @@ Se o projeto mantiver changelog, use um padrão consistente (ex.: Keep a Changel
 
 ---
 
-**Última atualização:** 07 de setembro de 2026  
-**Versão do App:** 0.3.0  
+**Última atualização:** 08 de setembro de 2026  
+**Versão do App:** 0.3.1  
 **Status:** ✅ Projeto com nova engine Rust (Tauri v2) e suíte automatizada  
 **Testes:** suíte automatizada (pytest + cargo test) | **Hacks tratados:** 14 de 14 (100%)
+
+---
+
+_Configurado via Agents Hub (v0.12.1)_
+
+---
+
+_Última atualização: 08/09/2026 • v0.12.1_
+_Editado via: Antigravity IDE | Modelo: Gemini 2.5 Pro | OS: Windows 11_
+

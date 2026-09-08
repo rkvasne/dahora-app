@@ -1,10 +1,10 @@
-# 📌 PRD — Dahora App (v0.3.0)
+# 📌 PRD — Dahora App (v0.3.1)
 
 > Navegação: [Documentação](README.md) • [README do projeto](../README.md) • [CHANGELOG](../CHANGELOG.md)
 
 **Documento:** Product Requirements Document (PRD)  
 **Produto:** Dahora App — utilitário Windows para timestamps e clipboard  
-**Versão do produto (referência):** v0.3.0  
+**Versão do produto (referência):** v0.3.1  
 **Status:** Final  
 **Data:** 20/01/2026
 

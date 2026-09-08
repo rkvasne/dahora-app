@@ -7,6 +7,15 @@ e este projeto adere ao [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-09-08
+
+### 🛡️ Governança & Tooling
+- **Sincronização com Agents Hub v0.12.1:** Satélite alinhado com o DNA e governança do Hub Central (`.agent/hub-channel.json`).
+- **Automação de Qualidade & Pre-commit:** Configuração de `.husky/pre-commit` com `lint-staged` e `.lintstagedrc.cjs`.
+- **Scripts Multiplataforma:** Ajustado `test:rust` para execução compatível no Windows (`cmd /c cargo test`) e registradas isenções em `.agent/local-exceptions.json`.
+- **Governança & Instruções:** Geração do `GEMINI.md` local com Stop Gates e correção de caracteres especiais/mojibake em `AGENTS.md`.
+- **Suíte de Testes Verificada:** 100% de aprovação nos testes automatizados Python (273 testes via pytest) e Rust (cargo test em `dahora-rust`).
+
 ## [0.3.0] - 2026-09-07
 
 ### 🚀 Nova Edição Rust (Tauri v2)

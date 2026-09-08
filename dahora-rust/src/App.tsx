@@ -564,7 +564,7 @@ export default function App() {
                   <div>
                     <div style={{ fontWeight: 700, fontSize: "16px" }}>Dahora App (Rust Native)</div>
                     <div style={{ fontSize: "12px", color: "var(--text-muted)" }}>
-                      Versão 0.3.0 • Tauri v2 • 100% Offline
+                      Versão 0.3.1 • Tauri v2 • 100% Offline
                     </div>
                   </div>
                 </div>

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "exceptions": [
+    {
+      "id": "dahora-exempt-analyze-deps",
+      "scope": "scripts:analyze:deps",
+      "reason": "Dahora root e projeto desktop Python/Rust sem dependencias JS no root.",
+      "owner": "rkvasne",
+      "status": "active",
+      "approvedAt": "2026-09-08",
+      "expiresAt": "2027-09-08"
+    },
+    {
+      "id": "dahora-exempt-analyze-unused",
+      "scope": "scripts:analyze:unused",
+      "reason": "Dahora root e projeto desktop Python/Rust sem dependencias JS no root.",
+      "owner": "rkvasne",
+      "status": "active",
+      "approvedAt": "2026-09-08",
+      "expiresAt": "2027-09-08"
+    }
+  ]
+}

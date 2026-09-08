@@ -1,10 +1,10 @@
 # 📚 Índice de Documentação - Dahora App
 
-> **Ponto central de navegação** para toda documentação do projeto Dahora App v0.3.0
+> **Ponto central de navegação** para toda documentação do projeto Dahora App v0.3.1
 
 > Navegação: [README do projeto](../README.md) • [CHANGELOG](../CHANGELOG.md)
 
-> **Última atualização:** 07 de setembro de 2026
+> **Última atualização:** 08 de setembro de 2026
 
 ---
 

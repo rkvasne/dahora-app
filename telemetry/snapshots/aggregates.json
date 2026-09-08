@@ -1,0 +1,61 @@
+{
+  "version": "0.12.0",
+  "createdAt": "2026-09-07T18:14:45.312Z",
+  "lastUpdated": "2026-09-08T04:45:15.173Z",
+  "satellites": {},
+  "modesUsed": {},
+  "skillsUsed": {},
+  "promptsUsed": {
+    "19": {
+      "count": 1,
+      "executions": 1,
+      "firstUsed": "2026-09-07T20:09:58.190Z",
+      "lastUsed": "2026-09-07T20:09:58.190Z",
+      "lastExecutionKey": "branch/main",
+      "lastExecutionAt": "2026-09-07T20:09:58.190Z",
+      "sources": {
+        "official-recorder": 1
+      }
+    },
+    "20": {
+      "count": 2,
+      "executions": 1,
+      "firstUsed": "2026-09-07T18:14:45.863Z",
+      "lastUsed": "2026-09-07T19:43:40.794Z",
+      "lastExecutionKey": "branch/main",
+      "lastExecutionAt": "2026-09-07T18:14:45.863Z",
+      "sources": {
+        "official-recorder": 2
+      }
+    },
+    "23": {
+      "count": 1,
+      "executions": 1,
+      "firstUsed": "2026-09-08T04:35:01.072Z",
+      "lastUsed": "2026-09-08T04:35:01.072Z",
+      "lastExecutionKey": "branch/main",
+      "lastExecutionAt": "2026-09-08T04:35:01.072Z",
+      "sources": {
+        "official-recorder": 1
+      }
+    },
+    "25": {
+      "count": 1,
+      "executions": 1,
+      "firstUsed": "2026-09-07T18:14:52.871Z",
+      "lastUsed": "2026-09-07T18:14:52.871Z",
+      "lastExecutionKey": "branch/main",
+      "lastExecutionAt": "2026-09-07T18:14:52.871Z",
+      "sources": {
+        "official-recorder": 1
+      }
+    }
+  },
+  "validationRuns": 4,
+  "buildRuns": 2,
+  "snapshotAt": "2026-09-08T04:45:21.542Z",
+  "partitions": {
+    "files": ["events-2026-09.jsonl"],
+    "note": "Buraco na sequencia de meses e ESPERADO: mes sem atividade nao gera arquivo. Ausencia nao e arquivo faltando nem dado perdido."
+  }
+}
