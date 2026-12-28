@@ -8,7 +8,7 @@
     "dev:rust": "npm --prefix dahora-rust run dev",
     "build:python": "py scripts/build.py",
     "build:rust": "npm --prefix dahora-rust run build",
-    "test:python": "py -m pytest",
+    "test:python": "node scripts/run-python.mjs -m pytest",
     "test:rust": "cmd /c cargo test --manifest-path dahora-rust/src-tauri/Cargo.toml",
     "test": "npm run test:python",
     "lint:python": "py -m flake8 dahora_app/",
@@ -46,6 +46,6 @@
     "prettier": "3.9.6"
   },
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.0.0"
   }
 }
