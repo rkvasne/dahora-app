@@ -1,7 +1,7 @@
 # 🤖 AI Agents - dahora-app
 
 > **Link do Hub:** `.agent/hub/` (Obrigatório)
-> **Hub Version:** v0.14.6
+> **Hub Version:** v0.14.7
 > **Modo:** Hub-First & SSoT (Single Source of Truth)
 
 Este projeto integra o ecossistema Agents Hub. O Agente de IA deve priorizar as definições centralizadas no Hub para comportamento e governança.
@@ -235,9 +235,9 @@ _Editado via: [IDE ou CLI] | Modelo: [modelo] | OS: [sistema operacional]_
 
 ---
 
-_Configurado via Agents Hub (v0.14.6)_
+_Configurado via Agents Hub (v0.14.7)_
 
 ---
 
-_Última atualização: 28/12/2026 • v0.14.6_
+_Última atualização: 28/12/2026 • v0.14.7_
 _Editado via: Antigravity | Modelo: Gemini Neon Medium | OS: Windows 11_

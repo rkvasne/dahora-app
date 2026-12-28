@@ -1,4 +1,4 @@
-﻿---
+---
 trigger: always_on
 ---
 
@@ -6,7 +6,7 @@ trigger: always_on
 
 > **Hub Link:** `.agent/hub/` (READ-ONLY)
 > **Priority:** P0 (GEMINI.md) > P1 (Persona) > P2 (Skill)
-> **Hub Version:** v0.14.6
+> **Hub Version:** v0.14.7
 > **Isolamento:** Hub ↔ Satélite (Governança Bidirecional)
 
 Este projeto consome inteligência centralizada do Agents Hub através de links para `.agent/hub/` (`junction` no Windows; `symlink` em Linux/WSL).
@@ -296,9 +296,9 @@ Ao finalizar uma tarefa:
 
 ---
 
-_Configurado via Agents Hub (v0.14.6)_
+_Configurado via Agents Hub (v0.14.7)_
 
 ---
 
-_Última atualização: 28/12/2026 • v0.14.6_
+_Última atualização: 28/12/2026 • v0.14.7_
 _Editado via: Antigravity | Modelo: Gemini Neon Medium | OS: Windows 11_

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "auto",
-  "expectedSha": "3e96a8ed18cc9a35908604c77d87d4b64bac003b",
+  "expectedSha": "8404725ce2cbea97720edc6fe3d933915bd54dab",
   "notes": "Use canary somente para testar o Hub vivo; nao ha checkout automatico.",
   "lastAutoRepin": {
     "from": "ae8f5524ae04938339f4f077149b4ebfe40d5d32",
@@ -11,15 +11,15 @@
     "checks": ["clean_tree", "ancestor_compatible", "impact_below_threshold"]
   },
   "lastManualRepin": {
-    "from": "d7e270359152ffdd4c14df8b473b3cfebdd1ebc7",
-    "to": "3e96a8ed18cc9a35908604c77d87d4b64bac003b",
-    "at": "2026-11-28T20:07:14.664Z",
+    "from": "3e96a8ed18cc9a35908604c77d87d4b64bac003b",
+    "to": "8404725ce2cbea97720edc6fe3d933915bd54dab",
+    "at": "2026-12-28T19:11:45.735Z",
     "impact": "blocking",
-    "approvedBy": "usuário, após revisar o diff de impacto (único motivo: piso de Node 20 -> 22, decisão 46)",
+    "approvedBy": "bloco hub:pre-commit-security já aplicado e validado em .husky/pre-commit",
     "reasons": [
       {
-        "code": "tooling_floor_raised",
-        "detail": "piso runtimes.0.baselineMajor: 20 -> 22"
+        "code": "pre_commit_changed",
+        "detail": "template de .husky/pre-commit mudou"
       }
     ],
     "checks": ["clean_tree", "ancestor_compatible", "impact_reviewed_by_human"]

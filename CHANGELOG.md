@@ -7,11 +7,14 @@ e este projeto adere ao [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-28
+
 ### 🛡️ Governança & Tooling
 
-- **Piso Node 22 (Decisão 46 do Hub):** Elevado `engines.node` em `package.json` de `>=20.0.0` para `>=22.0.0` e aplicado repin do Hub em `.agent/hub-channel.json` (`3e96a8ed`).
-- **Wrapper Python multiplataforma (`scripts/run-python.mjs`):** Scripts `*:python` (`dev`, `build`, `test`, `lint`, `typecheck`, `format`) passaram a priorizar o `.venv` na raiz do projeto (independente do `cwd`), com fallback para `py`/`python3`.
-- **Sincronização com Agents Hub v0.14.6:** Atualizados `AGENTS.md` e `GEMINI.md` para o modelo curto (< 24 KB), injetado gate de segurança (`hub:pre-commit-security`) em `.husky/pre-commit` e adicionado script `findings:check` (`doctor:satellite` 37/37 OK).
+- **Piso Node 22 (Decisão 46 do Hub):** Elevado `engines.node` em `package.json` de `>=20.0.0` para `>=22.0.0` e aplicado repin do Hub em `.agent/hub-channel.json` (`8404725c`, Hub v0.14.7).
+- **Wrapper Python multiplataforma (`scripts/run-python.mjs`):** Scripts `*:python` (`dev`, `build`, `test`, `lint`, `typecheck`, `format`) passaram a priorizar o `.venv` na raiz do projeto (independente do `cwd`), com fallback para `py`/`python3` e propagação de sinal.
+- **Sincronização com Agents Hub v0.14.7:** Atualizados `AGENTS.md` e `GEMINI.md` para o modelo curto (< 24 KB), injetado gate `hub:pre-commit-security` em `.husky/pre-commit`, adicionado script `findings:check` e gerado snapshot de telemetria (`doctor:satellite` 37/37 OK, `check:hub` OK).
+- **Aprendizado da release (fato observado):** `npm test` falhava no lote do Node 22 porque `py -m pytest` invocava o Python global (sem `pytest`) ignorando o `.venv` local; isolar a resolução em `scripts/run-python.mjs` via `import.meta.dirname` eliminou a dependência de shell ativado e de `cwd`.
 
 ## [0.3.1] - 2026-09-08
 
